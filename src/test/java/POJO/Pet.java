@@ -1,9 +1,9 @@
-package pages;
+package POJO;
 
 import java.util.List;
 import java.util.Map;
 
-public class Pet {
+public  class Pet {
     private int id;
     private String name;
     private String status;
